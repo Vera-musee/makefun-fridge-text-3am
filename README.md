@@ -5,7 +5,3 @@
 # The Fridge Texts at 3AM
 
 It's 3 AM, the mayonnaise is sweating, and I need you here before the eggs stage a coup.
-
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
-
-88 characters · sha256 `0eecb52297a1da2a55c38d98c3e3df1b1f4e22eec25c63713322c37231bc3b82`
